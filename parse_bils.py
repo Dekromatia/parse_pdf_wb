@@ -11,7 +11,8 @@ from openpyxl.styles import Font
 
 
 FOLDER_PATH = "PDF"
-OUTPUT_FILE = "Чеки.xlsx"
+concurrent_date = datetime.now().strftime("%d.%m.%Y")
+OUTPUT_FILE = f"Чеки от {concurrent_date}.xlsx"
 
 
 # РЕГУЛЯРКИ
